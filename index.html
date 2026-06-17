@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="uk" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lilia | Квітковий простір вашого міста</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Montserrat', sans-serif; color: #4A4A4A; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .bg-lilia-pink { background-color: #E86FA0; }
+        .text-lilia-pink { color: #E86FA0; }
+        .border-lilia-pink { border-color: #E86FA0; }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- Навігація -->
+    <header class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <img src="https://i.ibb.co/LntM58M/lilia-logo-placeholder.png" alt="Lilia Logo" class="h-10">
+                <span class="text-xl font-semibold tracking-tighter uppercase hidden sm:block">LILIA</span>
+            </div>
+            <nav class="hidden md:flex space-x-10 text-xs uppercase tracking-[0.2em] font-semibold">
+                <a href="#services" class="hover:text-lilia-pink transition">Послуги</a>
+                <a href="#about" class="hover:text-lilia-pink transition">Про нас</a>
+                <a href="#contacts" class="hover:text-lilia-pink transition">Контакти</a>
+            </nav>
+            <a href="tel:+380000000000" class="text-xs font-bold bg-lilia-pink text-white px-6 py-3 rounded-full hover:shadow-lg transition duration-300">
+                ЗАМОВИТИ
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Блок -->
+    <section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&q=80&w=2000" alt="Flowers Background" class="w-full h-full object-cover opacity-10">
+        </div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-3xl">
+                <p class="text-lilia-pink font-semibold tracking-[0.3em] uppercase mb-4 animate-fade-in">Естетика вашого дня</p>
+                <h1 class="text-6xl md:text-8xl font-serif text-gray-900 leading-[1.1] mb-8">
+                    Магія квітів у кожній <span class="italic text-lilia-pink">деталі</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-500 mb-10 leading-relaxed font-light max-w-xl">
+                    Ми створюємо не просто букети, а емоції, що залишаються в серці. Авторська флористика з доставкою по місту.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#catalog" class="bg-lilia-pink text-white px-10 py-5 text-center font-semibold rounded-full hover:bg-gray-900 transition shadow-xl">
+                        Обрати букет
+                    </a>
+                    <a href="#contacts" class="border border-gray-200 px-10 py-5 text-center font-semibold rounded-full hover:border-lilia-pink transition">
+                        Зв'язатися з нами
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок Переваг (Stats) -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="text-center p-6">
+                <h3 class="text-3xl font-serif mb-2">60 хв</h3>
+                <p class="text-xs uppercase tracking-widest text-gray-400">Швидка доставка</p>
+            </div>
+            <div class="text-center p-6 border-y md:border-y-0 md:border-x border-gray-200">
+                <h3 class="text-3xl font-serif mb-2">100%</h3>
+                <p class="text-xs uppercase tracking-widest text-gray-400">Свіжість квітів</p>
+            </div>
+            <div class="text-center p-6">
+                <h3 class="text-3xl font-serif mb-2">1500+</h3>
+                <p class="text-xs uppercase tracking-widest text-gray-400">Щасливих клієнтів</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Послуги -->
+    <section id="services" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                <div class="max-w-2xl">
+                    <h2 class="text-4xl md:text-6xl font-serif text-gray-900 mb-6">Наші послуги</h2>
+                    <p class="text-gray-500">Професійний підхід до кожного замовлення. Ми знаємо, як зробити ваше свято особливим.</p>
+                </div>
+                <div class="h-0.5 w-24 bg-lilia-pink mb-4 hidden md:block"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-12">
+                <!-- Картка Послуги -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden aspect-[4/5] rounded-3xl mb-6">
+                        <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&q=80&w=800" alt="Bouquet" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition"></div>
+                    </div>
+                    <h3 class="text-2xl font-serif mb-2">Авторські букети</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Унікальні композиції від наших провідних флористів, зібрані з любов'ю.</p>
+                </div>
+
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden aspect-[4/5] rounded-3xl mb-6">
+                        <img src="https://images.unsplash.com/photo-1527061011665-3652c757a4d4?auto=format&fit=crop&q=80&w=800" alt="Wedding" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition"></div>
+                    </div>
+                    <h3 class="text-2xl font-serif mb-2">Весільна флористика</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Повний спектр оформлення: від букета нареченої до декору залу.</p>
+                </div>
+
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden aspect-[4/5] rounded-3xl mb-6">
+                        <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&q=80&w=800" alt="Decor" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition"></div>
+                    </div>
+                    <h3 class="text-2xl font-serif mb-2">Оформлення івентів</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Створюємо квіткову атмосферу для корпоративів, виставок та днів народження.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Переваги -->
+    <section id="about" class="py-24 bg-gray-50 overflow-hidden">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1523694553227-b18210b0155b?auto=format&fit=crop&q=80&w=1000" alt="Clinic interior" class="rounded-3xl shadow-2xl relative z-10">
+                <div class="absolute -top-10 -left-10 w-64 h-64 bg-lilia-pink/10 rounded-full blur-3xl"></div>
+            </div>
+            <div>
+                <h2 class="text-4xl md:text-5xl font-serif text-gray-900 mb-8 leading-tight">Простір, де квіти <br><span class="italic text-lilia-pink">оживають</span></h2>
+                <div class="space-y-8">
+                    <div class="flex gap-6">
+                        <div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center shrink-0 shadow-sm">
+                            <span class="text-lilia-pink text-xl">♥</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold mb-2">Турбота про клієнта</h4>
+                            <p class="text-gray-500 text-sm">Ми підбираємо квіти під ваш настрій та бюджет, надаючи безкоштовні консультації.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center shrink-0 shadow-sm">
+                            <span class="text-lilia-pink text-xl">✿</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold mb-2">Ексклюзивні сорти</h4>
+                            <p class="text-gray-500 text-sm">Співпрацюємо з найкращими плантаціями, щоб ви мали доступ до рідкісних квітів.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="mt-12 text-lilia-pink font-bold border-b-2 border-lilia-pink pb-2 hover:text-gray-900 hover:border-gray-900 transition">
+                    Дізнатися більше про нас
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Блок -->
+    <section class="py-24 bg-lilia-pink text-white">
+        <div class="container mx-auto px-6 text-center">
+            <div class="max-w-2xl mx-auto">
+                <h2 class="text-4xl md:text-5xl font-serif mb-8 leading-tight">Подаруйте посмішку коханій людині прямо зараз</h2>
+                <p class="text-pink-100 mb-10 text-lg">Залиште заявку, і ми допоможемо обрати ідеальний букет за 5 хвилин.</p>
+                <form class="flex flex-col sm:flex-row gap-4 bg-white p-2 rounded-2xl sm:rounded-full">
+                    <input type="tel" placeholder="+38 (0__) ___ __ __" class="flex-grow px-8 py-4 bg-transparent text-gray-900 focus:outline-none placeholder:text-gray-300">
+                    <button class="bg-gray-900 text-white px-10 py-4 rounded-xl sm:rounded-full font-bold hover:bg-black transition">
+                        Надіслати
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакти -->
+    <footer id="contacts" class="py-24 bg-white border-t border-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-8">
+                        <img src="https://i.ibb.co/LntM58M/lilia-logo-placeholder.png" alt="Lilia Logo" class="h-10">
+                        <span class="font-bold tracking-tighter uppercase">LILIA</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-8">
+                        Створюємо флористичне мистецтво для вашого затишку та найважливіших моментів.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold uppercase tracking-widest text-xs mb-8 text-gray-400">Локація</h4>
+                    <p class="text-gray-700 mb-2">м. Київ, вул. Центральна, 12</p>
+                    <p class="text-gray-400 text-sm italic">Ми працюємо без вихідних</p>
+                </div>
+                <div>
+                    <h4 class="font-bold uppercase tracking-widest text-xs mb-8 text-gray-400">Зв'язок</h4>
+                    <a href="tel:+380000000000" class="text-gray-700 block mb-2 hover:text-lilia-pink">+38 (000) 000-00-00</a>
+                    <a href="mailto:hello@lilia.ua" class="text-gray-700 block hover:text-lilia-pink">hello@lilia.ua</a>
+                </div>
+                <div>
+                    <h4 class="font-bold uppercase tracking-widest text-xs mb-8 text-gray-400">Соціальні мережі</h4>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 border border-gray-100 flex items-center justify-center rounded-full hover:border-lilia-pink hover:text-lilia-pink transition">IG</a>
+                        <a href="#" class="w-10 h-10 border border-gray-100 flex items-center justify-center rounded-full hover:border-lilia-pink hover:text-lilia-pink transition">FB</a>
+                        <a href="#" class="w-10 h-10 border border-gray-100 flex items-center justify-center rounded-full hover:border-lilia-pink hover:text-lilia-pink transition">TG</a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-20 pt-8 border-t border-gray-100 text-center text-[10px] text-gray-300 uppercase tracking-[0.2em]">
+                &copy; 2024 Lilia Flower Shop. Всі права захищені.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
